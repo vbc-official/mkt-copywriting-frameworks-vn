@@ -1,0 +1,17 @@
+{
+  "name": "mkt-copywriting-frameworks-vn",
+  "displayName": "Ứng dụng cấu trúc viết bài bán hàng (PAS, AIDA, BAB) tiếng Việt",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mkt-copywriting-frameworks-vn",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Ứng dụng cấu trúc viết bài bán hàng (PAS, AIDA, BAB) tiếng Việt - Biên soạn nội dung bán hàng (Sales Copy) cho bài đăng mạng xã hội | AI Skill SEO & Thương hiệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mkt-copywriting-frameworks-vn cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mkt-copywriting-frameworks-vn"
+  ]
+}
